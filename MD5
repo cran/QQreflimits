@@ -1,0 +1,15 @@
+d0cff665d9d5089b42b74581656f4d73 *DESCRIPTION
+cf945bd09e34f4510e1f4db95831abbf *NAMESPACE
+b23607cdc359b0f6eabe2b76eec5dfb2 *NEWS.md
+e50d4ba85002946bc6d4ab65130fddf8 *R/BC_Limits.r
+4329a465c488754dcb5e288cd7b1141e *R/BCr_Pval.r
+772bd7205ebd8ca1642f3adaf7457da1 *R/QQnorm.r
+e86f08b3aad3a5c56765b65f1ea840d8 *R/nonp_limits.r
+51d8fd66d822b260b5998e4c1e118523 *R/para_limits.r
+9e93dce0a8e85cb17e2d797c76425414 *README.md
+7cad090376260aade887ea0c9bdf8e96 *man/BC_limits.Rd
+669d0110954162266efa90e25fad04db *man/BCr_Pval.Rd
+3de73ea10b35ad804942f31aefea3be1 *man/QQnorm.Rd
+711db99662c16f49d54b6b880b914ba8 *man/figures/README-example-1.png
+9e1037da477e512cf8e3a5e9138f4745 *man/nonp_limits.Rd
+c22f0ae456ed488058e781aed6725a52 *man/para_limits.Rd
